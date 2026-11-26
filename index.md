@@ -4,13 +4,15 @@ title: Programming lessons
 
 # Programming lessons
 
-A free series of lessons to review or get started. Every topic has runnable examples and exercises with solutions.
+A free series of lessons to review or get started. Every topic has runnable examples and exercises with solutions, in English and Italian.
+
+New to TypeScript? Start there: the other topics use it.
 
 | Topic | Status |
 |---|---|
-| [Design Patterns](/design-patterns/) | In progress |
+| [TypeScript](/typescript/) ([italiano](/typescript/it/)) | Available |
+| [Design Patterns](/design-patterns/) ([italiano](/design-patterns/it/)) | Available |
 | Algorithms | Coming soon |
-| TypeScript | Coming soon |
 | SQL | Coming soon |
 | MongoDB | Coming soon |
 | Python | Coming soon |
