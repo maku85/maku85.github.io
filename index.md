@@ -14,6 +14,7 @@ New to TypeScript? Start there: the other topics use it.
 | [Design Patterns](/design-patterns/) ([italiano](/design-patterns/it/)) | Available |
 | [Algorithms](/algorithms/) ([italiano](/algorithms/it/)) | Available |
 | [SQL](/sql/) ([italiano](/sql/it/)) | Available |
+| [Testing](/testing/) ([italiano](/testing/it/)) | Available |
 | MongoDB | Coming soon |
 | Python | Coming soon |
 | Machine Learning | Coming soon |
