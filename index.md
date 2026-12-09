@@ -13,7 +13,7 @@ New to TypeScript? Start there: the other topics use it.
 | [TypeScript](/typescript/) ([italiano](/typescript/it/)) | Available |
 | [Design Patterns](/design-patterns/) ([italiano](/design-patterns/it/)) | Available |
 | [Algorithms](/algorithms/) ([italiano](/algorithms/it/)) | Available |
-| SQL | Coming soon |
+| [SQL](/sql/) ([italiano](/sql/it/)) | Available |
 | MongoDB | Coming soon |
 | Python | Coming soon |
 | Machine Learning | Coming soon |
