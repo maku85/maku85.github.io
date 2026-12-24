@@ -20,6 +20,7 @@ New to TypeScript? Start there: the other topics use it.
 | [Algorithms](/algorithms/) ([italiano](/algorithms/it/)) | 18 |
 | [SQL](/sql/) ([italiano](/sql/it/)) | 11 |
 | [Testing](/testing/) ([italiano](/testing/it/)) | 11 |
+| [Backend Security](/backend-security/) ([italiano](/backend-security/it/)) | 12 |
 
 ## Tools and apps
 
