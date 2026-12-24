@@ -1,20 +1,40 @@
 ---
-title: Programming lessons
+title: Lessons, tools and apps
 ---
 
-# Programming lessons
+Free lessons, tools and apps I build in the open. The source of each is on
+[GitHub](https://github.com/maku85). More about me on
+[maurocunsolo.xyz](https://www.maurocunsolo.xyz).
 
-A free series of lessons to review or get started. Every topic has runnable examples and exercises with solutions, in English and Italian.
+## Programming lessons
+
+A free series of lessons to review or get started. Every topic has runnable
+examples and exercises with solutions, in English and Italian.
 
 New to TypeScript? Start there: the other topics use it.
 
-| Topic | Status |
+| Topic | Lessons |
 |---|---|
-| [TypeScript](/typescript/) ([italiano](/typescript/it/)) | Available |
-| [Design Patterns](/design-patterns/) ([italiano](/design-patterns/it/)) | Available |
-| [Algorithms](/algorithms/) ([italiano](/algorithms/it/)) | Available |
-| [SQL](/sql/) ([italiano](/sql/it/)) | Available |
-| [Testing](/testing/) ([italiano](/testing/it/)) | Available |
-| MongoDB | Coming soon |
-| Python | Coming soon |
-| Machine Learning | Coming soon |
+| [TypeScript](/typescript/) ([italiano](/typescript/it/)) | 14 |
+| [Design Patterns](/design-patterns/) ([italiano](/design-patterns/it/)) | 27 |
+| [Algorithms](/algorithms/) ([italiano](/algorithms/it/)) | 18 |
+| [SQL](/sql/) ([italiano](/sql/it/)) | 11 |
+| [Testing](/testing/) ([italiano](/testing/it/)) | 11 |
+
+## Tools and apps
+
+They run in the browser, with no account and nothing to install.
+
+- [Benchyx](/benchyx/): developer tools such as a JSON formatter, JWT decoder,
+  regex tester, text diff and converters.
+- [Glowbeat](/glow-beat/): a loop-based dance music maker. Drag loops onto
+  tracks, write melodies in the piano roll, export WAV.
+- [Mind Forge](/mind-forge/): eleven short games based on classic cognitive
+  psychology tasks, plus a daily session for your weakest areas.
+
+## Libraries and agent skills
+
+- [Orvaxis](/orvaxis/): documentation of a runtime for Node.js APIs, with
+  routing, policies, typed contracts and tracing.
+- [packsmith](/packsmith/): an agent skill that turns a theme description into
+  a coherent low-poly 3D asset pack for Godot and other engines.
