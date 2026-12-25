@@ -21,6 +21,7 @@ New to TypeScript? Start there: the other topics use it.
 | [SQL](/sql/) ([italiano](/sql/it/)) | 11 |
 | [Testing](/testing/) ([italiano](/testing/it/)) | 11 |
 | [Backend Security](/backend-security/) ([italiano](/backend-security/it/)) | 12 |
+| [Python](/python/) ([italiano](/python/it/)) | 15 |
 
 ## Tools and apps
 
