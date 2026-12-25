@@ -23,6 +23,7 @@ New to TypeScript? Start there: the other topics use it.
 | [Backend Security](/backend-security/) ([italiano](/backend-security/it/)) | 12 |
 | [Python](/python/) ([italiano](/python/it/)) | 15 |
 | [AI Engineering](/ai-engineering/) ([italiano](/ai-engineering/it/)) | 15 |
+| [Event-Driven Systems](/event-driven/) ([italiano](/event-driven/it/)) | 12 |
 
 ## Tools and apps
 
